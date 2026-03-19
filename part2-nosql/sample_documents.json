@@ -1,0 +1,126 @@
+[
+  {
+    "order_id": "ORD1001",
+    "order_date": "2023-01-10",
+    "customer": {
+      "customer_id": "C001",
+      "name": "Rohan Mehta",
+      "email": "rohan@gmail.com",
+      "city": "Mumbai"
+    },
+    "sales_rep": {
+      "sales_rep_id": "SR01",
+      "name": "Deepak Joshi",
+      "email": "deepak@corp.com"
+    },
+    "items": [
+      {
+        "product_id": "P001",
+        "product_name": "Laptop",
+        "category": "Electronics",
+        "unit_price": 55000,
+        "quantity": 1
+      }
+    ]
+  },
+
+  {
+    "order_id": "ORD1002",
+    "order_date": "2023-01-17",
+    "customer": {
+      "customer_id": "C002",
+      "name": "Priya Sharma",
+      "email": "priya@gmail.com",
+      "city": "Delhi"
+    },
+    "sales_rep": {
+      "sales_rep_id": "SR02",
+      "name": "Anita Desai",
+      "email": "anita@corp.com"
+    },
+    "items": [
+      {
+        "product_id": "P004",
+        "product_name": "Notebook",
+        "category": "Stationery",
+        "unit_price": 120,
+        "quantity": 4
+      }
+    ]
+  },
+
+  {
+    "order_id": "ORD1003",
+    "order_date": "2023-02-05",
+    "customer": {
+      "customer_id": "C003",
+      "name": "Amit Verma",
+      "email": "amit@gmail.com",
+      "city": "Bangalore"
+    },
+    "sales_rep": {
+      "sales_rep_id": "SR03",
+      "name": "Ravi Kumar",
+      "email": "ravi@corp.com"
+    },
+    "items": [
+      {
+        "product_id": "P002",
+        "product_name": "Smartphone",
+        "category": "Electronics",
+        "unit_price": 30000,
+        "quantity": 2
+      }
+    ]
+  },
+
+  {
+    "order_id": "ORD1004",
+    "order_date": "2023-03-12",
+    "customer": {
+      "customer_id": "C004",
+      "name": "Sneha Kapoor",
+      "email": "sneha@gmail.com",
+      "city": "Mumbai"
+    },
+    "sales_rep": {
+      "sales_rep_id": "SR01",
+      "name": "Deepak Joshi",
+      "email": "deepak@corp.com"
+    },
+    "items": [
+      {
+        "product_id": "P007",
+        "product_name": "Pen Set",
+        "category": "Stationery",
+        "unit_price": 250,
+        "quantity": 3
+      }
+    ]
+  },
+
+  {
+    "order_id": "ORD1005",
+    "order_date": "2023-04-20",
+    "customer": {
+      "customer_id": "C005",
+      "name": "Rahul Singh",
+      "email": "rahul@gmail.com",
+      "city": "Delhi"
+    },
+    "sales_rep": {
+      "sales_rep_id": "SR02",
+      "name": "Anita Desai",
+      "email": "anita@corp.com"
+    },
+    "items": [
+      {
+        "product_id": "P003",
+        "product_name": "Tablet",
+        "category": "Electronics",
+        "unit_price": 20000,
+        "quantity": 1
+      }
+    ]
+  }
+]
